@@ -1,4 +1,4 @@
-﻿namespace WorkoutTrackerAPI.Models
+﻿namespace WorkoutTrackerAPI.Models.Entities
 {
     public class Muscles
     {
